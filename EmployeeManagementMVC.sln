@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36908.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EmployeeManagementMVC", "EmployeeManagementMVC\EmployeeManagementMVC.csproj", "{3802F4DD-2021-456E-B1F5-C6DE5E4FFBD1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3802F4DD-2021-456E-B1F5-C6DE5E4FFBD1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3802F4DD-2021-456E-B1F5-C6DE5E4FFBD1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3802F4DD-2021-456E-B1F5-C6DE5E4FFBD1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3802F4DD-2021-456E-B1F5-C6DE5E4FFBD1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0BE4E5DB-7A52-4D48-862C-3A4D7E9A17AB}
+	EndGlobalSection
+EndGlobal

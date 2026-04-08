@@ -1,0 +1,45 @@
+﻿@{
+    ViewData["Title"] = "Statistics";
+}
+
+<div class="container">
+    <h1>Employee Statistics</h1>
+
+    <div class="row mt-4">
+        <div class="col-md-3">
+            <div class="card text-white bg-primary mb-3">
+                <div class="card-header">Total Employees</div>
+                <div class="card-body">
+                    <h2 class="card-title">@ViewBag.TotalCount</h2>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card text-white bg-success mb-3">
+                <div class="card-header">Active Employees</div>
+                <div class="card-body">
+                    <h2 class="card-title">@ViewBag.ActiveCount</h2>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card text-white bg-info mb-3">
+                <div class="card-header">Total Monthly Salary</div>
+                <div class="card-body">
+                    <h2 class="card-title">@ViewBag.TotalSalary.ToString("C")</h2>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card text-white bg-warning mb-3">
+                <div class="card-header">Average Salary</div>
+                <div class="card-body">
+                    <h2 class="card-title">@ViewBag.AverageSalary.ToString("C")</h2>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
